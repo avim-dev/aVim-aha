@@ -1,4 +1,4 @@
-[English](./ide-agent-vs-cli-agent.md) · [返回首页](./README.zh-CN.md)
+[English](./why-cli-agent.md) · [返回首页](./README.zh-CN.md)
 
 # 为什么是 CLI Agent，而不是 IDE Agent
 
